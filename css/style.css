@@ -1,0 +1,329 @@
+/* ฟอนต์ */
+h1 {
+    font-family: 'Playfair Display', serif;
+  color: #1C1C1C; /* ดำเทา เรียบหรู */;
+  font-size: 100;
+
+}
+
+h2 {
+   font-family: 'Noto Sans Thai', sans-serif;
+  color: #516daa;;
+  font-size: 15;
+}
+h3 {
+  font-family: 'Itim', cursive;
+  color: #130c0c;
+}
+
+
+
+
+
+/* รีเซ็ตพื้นฐาน */
+body, html {
+  background-color: #c6dff8;
+  margin: 0;
+  padding: 0;
+  height: 100vw;
+  font-family: 'IBM Plex Sans Thai', sans-serif;
+  box-sizing: border-box;
+}
+
+/* กล่องนอกสุด */
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* กล่องพื้นหลังเทา */
+.gray-background {
+  background-color: #e7f3ff;
+  width: 100%;
+  padding: 10px 0;
+ box-sizing: border-box; /* ให้ padding ไม่ทำให้ขนาดเกิน */
+}
+
+
+
+
+
+
+/* กล่องเนื้อหาด้านใน */
+.inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  padding: 0 10px;
+  flex-wrap: wrap; /* สำคัญ: ให้ wrap เมื่อจอเล็ก */
+   
+  box-sizing: border-box; /* ให้ padding ไม่ทำให้ขนาดเกิน */
+}
+
+/* กล่องข้อความ */
+.text {
+  flex: 1 1 300px; /* ให้ยืด-หดได้ */
+  
+  box-sizing: border-box; /* ให้ padding ไม่ทำให้ขนาดเกิน */
+}
+
+.text-center {
+  text-align: center;
+}
+
+
+
+
+/* กล่องรูปภาพ */
+.image {
+ 
+  text-align: center;
+}
+
+.image img {
+  max-width: 100%;
+  height: auto;
+  display: inline-block;
+  max-height: 400px; /* จำกัดความสูงของรูป */
+  
+  box-sizing: border-box; /* ให้ padding ไม่ทำให้ขนาดเกิน */
+}
+
+/* ✅ Responsive สำหรับหน้าจอเล็กกว่า 768px */
+@media (max-width: 768px) {
+  .inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .text, .image {
+    flex: 1 1 100%;
+  }
+
+  h1 {
+    font-size: 1.8em;
+  }
+
+  h2 {
+    font-size: 1.2em;
+  }
+
+  p {
+    font-size: 1em;
+  }
+}
+.container {
+  max-width: 100%;
+  display: flex;
+  box-sizing: border-box; /* ให้ padding ไม่ทำให้ขนาดเกิน */
+}
+.video-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+  border: 2px solid red;
+}
+.img-fluid {
+  max-width: 100%;
+  height: auto;
+}
+.margin-bottom-150 {
+  margin-bottom: 150px;
+}
+
+
+.two-column-container {
+  display: flex;
+  gap: 50px; /* ระยะห่างระหว่างคอลัมน์ */
+}
+
+body {
+    margin-left: 150px;
+    margin-right: 150px;
+  }
+.my-div {
+  background-color: #253322;
+}
+
+/* div {
+  border: 2px solid purple;
+} */
+.white-text {
+  color: #ffffff;
+}
+
+.brown-background {
+  background-color: #5F4633;
+}
+.light-background {
+  background-color: #e7f3ff;
+  margin-top: 80px; /* ให้กล่องครีมเว้นห่างจากด้านบน */
+  box-sizing: border-box;
+}
+
+.social-icons img {
+    margin-right: 30px;
+  }
+
+  .benefit-box {
+  background-color: #e7f3ff; /* สีฟ้าอ่อน */
+  padding: 16px;
+  border-radius: 8px; /* เพิ่มมุมโค้งเล็กน้อย (ถ้าไม่ต้องการ ลบออกได้) */
+  margin-top: 150px; /* ระยะห่างจากกล่องด้านบน */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* เงาเบาๆ เพิ่มความลอย */
+}
+
+<style>
+max-width: 800px;
+margin: 40px auto;
+color: var(--text-main);
+border: 1px solid rgba(255,255,255,0.6);
+position: relative;
+overflow: hidden;
+}
+
+
+.benefit-box::before {
+content: "";
+position: absolute;
+top: -80px;
+right: -80px;
+width: 160px;
+height: 160px;
+background: radial-gradient(circle, rgba(255,255,255,0.7), transparent 70%);
+border-radius: 50%;
+}
+
+
+.benefit-title {
+font-size: 24px;
+font-weight: 700;
+color: var(--accent);
+margin-bottom: 18px;
+text-align: center;
+}
+
+
+.benefit-list {
+list-style: none;
+padding: 0;
+margin: 0;
+font-size: 16px;
+line-height: 1.8;
+}
+
+
+.benefit-list li {
+position: relative;
+padding-left: 36px;
+margin-bottom: 10px;
+color: var(--text-muted);
+}
+
+
+.benefit-list li::before {
+content: '✔';
+position: absolute;
+left: 0;
+top: 0;
+color: var(--accent);
+font-weight: bold;
+}
+
+
+@media (max-width: 600px) {
+.benefit-box {
+padding: 20px;
+}
+.benefit-title {
+font-size: 20px;
+}
+.benefit-list li {
+font-size: 15px;
+}
+}
+</style>
+
+<link href="https://fonts.googleapis.com/css2?family=Itim&family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+  body {
+    background: linear-gradient(135deg, #e8f6ff, #f5fbff);
+    font-family: "Itim", cursive;
+    margin: 0;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+
+    .benefit-box {
+  background-color: #e7f3ff;      /* ฟ้าอ่อนน่ารัก */
+  border-radius: 20px;            /* มุมโค้งมน */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* เงาเบาๆ */
+  padding: 30px;
+  margin: 20px auto;              /* จัดให้อยู่กลางแนวนอน */
+  text-align: center;             /* จัดข้อความให้อยู่กลาง */
+  font-family: "Prompt", sans-serif; /* ฟอนต์ดูเรียบหรู */
+  color: #333;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-top: 160px;
+}
+
+/* ทำให้กล่องเด้งเล็กน้อยตอนเอาเมาส์ชี้ */
+.benefit-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* หัวข้อ */
+.benefit-box h2 {
+  color: #2a5bd7;
+  margin-bottom: 15px;
+  font-size: 1.8em;
+}
+
+/* ลิสต์ */
+.benefit-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.benefit-box li {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 10px 15px;
+  margin: 8px 0;
+  display: inline-block;
+  width: 80%;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+benefit-box h3 {
+  color: #070709;
+  margin-bottom: 15px;
+  font-size: 5.9em;
+}
+
+/* ลิสต์ */
+.benefit-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.benefit-box li {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 10px 15px;
+  margin: 8px 0;
+  display: inline-block;
+  width: 80%;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
